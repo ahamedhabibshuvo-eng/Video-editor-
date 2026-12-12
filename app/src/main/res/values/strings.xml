@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CineCut Studio</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_ai_lab">AI Lab</string>
+    <string name="nav_exports">Library</string>
+    <string name="action_new_project">New Video Project</string>
+    <string name="action_export_video">Export MP4</string>
+    <string name="action_share">Share</string>
+    <string name="action_open_in_editor">Open in Editor</string>
+    <string name="unlimited_badge">All Tools Unlocked • Unlimited • No Watermark</string>
+</resources>

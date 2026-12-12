@@ -1,0 +1,6 @@
+{
+  "name": "CineCut Studio",
+  "description": "All-in-one Android video editor with animation tools, AI text-to-video, text-to-audio, video-to-audio extraction, and smart subtitles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

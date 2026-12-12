@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path name="exports" path="exports/" />
+    <files-path name="generated_audio" path="generated_audio/" />
+    <files-path name="generated_video" path="generated_video/" />
+    <files-path name="animated_video" path="animated_video/" />
+    <cache-path name="cache" path="." />
+</paths>
